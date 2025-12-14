@@ -19,7 +19,7 @@ void load_png_grayscale(const char* filename,
                         unsigned& height) {
 
     FILE* fp = fopen(filename, "rb");
-    if (!fp) throw std::runtime_error("Cannot open PNG file");
+    if (!fp) throw std::runtime_error("Cannot open PNG file, file was null");
 
     unsigned char header[8];
     fread(header, 1, 8, fp);

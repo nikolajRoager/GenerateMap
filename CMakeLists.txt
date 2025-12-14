@@ -9,4 +9,5 @@ link_libraries(png)
 
 add_executable(GenerateFinalMap main.cpp
         loadGrayscalePng.h
-        loadGrayscalePng.cpp)
+        loadGrayscalePng.cpp
+        noiseGenerator.cpp)
